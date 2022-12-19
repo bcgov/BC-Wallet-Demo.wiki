@@ -9,7 +9,7 @@ The BC Wallet Demo is available at the following links:
 
 (Test Environment):
 - Student demo: https://bc-wallet-demo-test.apps.silver.devops.gov.bc.ca/digital-trust/showcase
-- Lawyer demo: https://bc-wallet-demo-dev.apps.silver.devops.gov.bc.ca/digital-trust/showcase/lawyer2
+- Lawyer and Verified Person Demo: https://bc-wallet-demo-dev.apps.silver.devops.gov.bc.ca/digital-trust/showcase/joyce
 
 (Production Environment):
 - Student demo: https://digital.gov.bc.ca/digital-trust/showcase
