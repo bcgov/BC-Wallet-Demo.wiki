@@ -13,4 +13,4 @@ The BC Wallet Demo is available at the following links:
 
 (Production Environment):
 - Student demo: https://digital.gov.bc.ca/digital-trust/showcase
-- Lawyer demo: https://digital.gov.bc.ca/digital-trust/showcase/lawyer2
+- Lawyer demo: https://digital.gov.bc.ca/digital-trust/showcase/joyce
